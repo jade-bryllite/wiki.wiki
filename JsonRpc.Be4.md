@@ -1,8 +1,4 @@
 # Bryllite JSON-RPC for Be4
-jade edited this page on 2019-10-20 
-version: 0.4.9a
-  
-## JSON RPC API
   
 [JSON](https://json.org) is a lightweight data-interchange format. It can represent numbers, strings, ordered sequences of values, and collections of name/value pairs.
   
